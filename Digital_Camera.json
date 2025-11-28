@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "name": "SONY Cyber-shot",
+        "image": "https://i.pinimg.com/736x/7a/9b/c2/7a9bc268e3d8132493a76fc04dd75fd2.jpg",
+        "description": "Good condition",
+         "price": 125
+    },
+    {
+        "id": 2,
+        "name": "Kodak pixpro fz55 decoration inspo",
+        "image": "https://i.pinimg.com/736x/e7/5e/e8/e75ee8425b3dfc1dec1c5a13922e2999.jpg",
+        "description": "Good condition",
+        "price": 185
+    },
+    {
+        "id": 3,
+        "name": "Canon Digital IXUS 9515",
+        "image": "https://i.pinimg.com/736x/31/7f/d8/317fd8da15500b87e3da79313eebe86a.jpg",
+        "description": "Good condition",
+        "price": 285
+    },
+    {
+        "id": 4,
+        "name": "Nikon COOLPIX",
+        "image": "https://i.pinimg.com/1200x/10/31/59/1031598ae38eca84663c44671810b4ff.jpg",
+        "description": "AGood condition",
+        "price": 200
+    },
+    {
+        "id": 5,
+        "name": "Nikon COOLPIX",
+        "image": "https://i.pinimg.com/736x/17/54/32/1754323fd499eba0514b64e1e1a130a5.jpg",
+        "description": "Good condition",
+        "price": 225
+    },
+    {
+        "id": 6,
+        "name": "Canon PowerShot A40",
+        "image": "https://i.pinimg.com/1200x/67/05/49/670549b629aea2271f39943167650f8c.jpg",
+        "description": "Good condition",
+        "price": 125
+    },
+    {
+        "id": 7,
+        "name": "SONY Carl Zeiss",
+        "image": "https://i.pinimg.com/1200x/0c/b0/66/0cb06613f8fc13e21106ae8033c4f325.jpg",
+        "description":"Good condition",
+        "price": 275
+    },
+    {
+        "id": 8,
+        "name": "Samsung PL120",
+        "image": "https://i.pinimg.com/736x/7a/88/99/7a8899517a423a7f3c62fed34d831fd6.jpg",
+        "description": "Good condition" ,
+        "price": 165
+    },
+    {
+        "id": 9,
+        "name": "FujiFilm Finepix F20",
+        "image": "https://i.pinimg.com/1200x/88/bc/ed/88bced03522d0f383e989c2c05d4bdd8.jpg",
+        "description": "Good condition",
+        "price": 130
+    },
+    {
+        "id": 10,
+        "name": "Casio Exilim Z70",
+        "image": "https://i.pinimg.com/1200x/39/38/58/3938585bc2f35b501fe4c5d918304fb7.jpg",
+        "description": "Good condition",
+        "price": 125
+    },
+    {
+        "id": 11,
+        "name": "LUMIX",
+        "image": "https://i.pinimg.com/736x/ba/f3/79/baf379d434ba21bb2b5fa137cbc679e8.jpg",
+        "description": "Good condition" ,
+        "price": 150
+    },
+    {
+        "id": 12,
+        "name": "Olympus FE-340",
+        "image": "https://i.pinimg.com/736x/3a/dd/93/3add93dcee9c8f64b79a0f280b359054.jpg",
+        "description": " Good condition" ,
+        "price": 135
+    },
+    {
+        "id": 13,
+        "name": "Casio Exilim Z1080",
+        "image": "https://i.pinimg.com/736x/f2/01/bb/f201bb2bd53d2421ec8dc036998a0be7.jpg",
+        "description": "Good condition",
+        "price": 100
+    },
+    {
+        "id": 14,
+        "name": "Canon IXUS 115 HS",
+        "image": "https://i.pinimg.com/1200x/f3/8a/8f/f38a8f8c0469831cf7168adaccb20585.jpg",
+        "description":" Good condition",
+        "price": 115
+    },
+    {
+        "id": 15,
+        "name": "SAMSUNG L700",
+        "image": "https://i.pinimg.com/736x/81/63/1c/81631cd03b77ce0dbee288f458faae7d.jpg",
+        "description":"Good condition",
+        "price": 26.99
+    },
+    {
+        "id": 16,
+        "name": "Kodak",
+        "image": "https://i.pinimg.com/736x/48/6f/ee/486fee09e808389f03f10d168dd60328.jpg",
+        "description": "Good condition",
+        "price": 185
+    }
+]
